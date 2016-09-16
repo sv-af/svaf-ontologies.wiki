@@ -5,10 +5,10 @@ SE-GPS takes advantage of Semantic Web technologies to establish traceability li
 SE-GPS helps to eliminate existing knowledge silos and further allows for information security to become an integrated part of software development processes.
 
 More information about SE-GPS and the SVAF Architecture can be found here:
-* SE-GPS online visualization tool
-* Overview of the SVAF Architecture
-* Documentation of Ontologies
-* Sample SPARQL Queries
+* [SE-GPS online visualization tool](http://aseg.cs.concordia.ca/segps/)
+* [Overview of the SVAF Architecture](https://github.com/segps/segps-ontologies/wiki/Overview-of-SVAF-Architecture)
+* [Documentation of Ontologies](https://github.com/segps/segps-ontologies/wiki/OWLDoc)
+* [Sample SPARQL Queries](https://github.com/segps/segps-ontologies/wiki/Sample-SPARQL-Queries)
 
 If you have any questions or comments, please contact us:
 Email- [sultan@alqahtani.info](mailto:sultan@alqahtani.info) or [e_eghan@encs.concordia.ca](mailto:e_eghan@encs.concordia.ca)
