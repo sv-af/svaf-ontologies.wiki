@@ -21,7 +21,7 @@ PREFIX code: <http://se-on.org/ontologies/domain-specific/2012/02/code.owl#>
 ```sparql
 SELECT *
 FROM <http://svaf-data.com>
-{
+WHERE{
    ?p a sevont:AffectedRelease.
    ?vuln sevont:affectRelease ?p.
    ?vuln sevont:hasVulnerabilityId ?vulnID.
@@ -35,6 +35,7 @@ FROM <http://svaf-data.com>
 ```sparql
 SELECT ?p ?depP
 FROM <http://svaf-data.com>
+WHERE
 {
    ?p a build:BuildRelease.
    ?link build:hasDependantLink ?depP.
@@ -50,7 +51,7 @@ DependencyLink(?link) ^ BuildRelease(?p1) ^ BuildRelease(?p2) ^ hasDependancyLin
 ```sparql
 SELECT ?p ?depP
 FROM <http://svaf-data.com>
-{
+WHERE{
    ?p a build:BuildRelease.
    ?depP a build:BuildRelease.
    ?depP main:dependsOn+ ?p. 
@@ -61,7 +62,7 @@ FROM <http://svaf-data.com>
 ```sparql
 SELECT ?p1 ?p2 ?simMeasure
 FROM <http://svaf-data.com>
-{
+WHERE{
    ?simMeasure a meas:SimilarityMeasure.
    ?simMeasure meas:measuresThing ?p1.
    ?simMeasure meas:measuresThing ?p2.
@@ -78,7 +79,7 @@ FROM <http://svaf-data.com>
 ```sparql
 SELECT distinct *
 FROM <http://svaf-data.com>
-{
+WHERE{
    ?p a build:buildRelease.
    ?p main:containsFile ?file.
    ?file code:containsCodeEntity ?entity.
